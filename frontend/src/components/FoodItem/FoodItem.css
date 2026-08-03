@@ -1,0 +1,117 @@
+.food-item {
+    width: 100%;
+    margin: auto;
+    border-radius: var(--border-radius-lg);
+    background: white;
+    box-shadow: var(--shadow-soft);
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: fadeIn 0.8s ease backwards;
+    overflow: hidden;
+}
+
+.food-item:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.food-item-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.food-item:hover .food-item-image {
+    transform: scale(1.05);
+}
+
+.food-item-info {
+    padding: 24px;
+}
+
+.food-item-name-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.food-item-name-rating p {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.food-item-name-rating .star img {
+    width: 75px;
+}
+
+.food-item-desc {
+    color: var(--text-dim);
+    font-size: 14px;
+    line-height: 1.5;
+    height: 42px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.food-item-price {
+    color: var(--primary-color);
+    font-size: 24px;
+    font-weight: 700;
+    margin: 15px 0 0;
+    display: flex;
+    align-items: center;
+}
+
+.food-item-img-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.food-item-img-container .add {
+    width: 40px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.3s;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+}
+
+.food-item-img-container .add:hover {
+    transform: scale(1.1) rotate(90deg);
+}
+
+.food-item-counter {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 50px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.food-item-counter img {
+    width: 32px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.food-item-counter img:active {
+    transform: scale(0.9);
+}
+
+.food-item-counter p {
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--text-main);
+}
